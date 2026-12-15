@@ -1,85 +1,45 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=ffff&height=120&section=header"/>
+# Olá, eu sou o Pierre Souza 👋
 
-[![Typing SVG](<https://readme-typing-svg.demolab.com?font=Play&vCenter=true&left=true&size=50&pause=1000&color=FFF&width=1000&height=65&lines=Ol%C3%A1+%2C+eu+me+chamo+Pierre+;Seja+Bem-Vindo(a)+!+👋>)](https://git.io/typing-svg)
+**Front-End Developer** focado em **React, TypeScript e Next.js**, atuando na **[@BillinkAI](https://github.com/BillinkAI)** em São Paulo.
 
-[![](https://visitcount.itsvg.in/api?id=pierresouza&icon=1&color=3)](https://visitcount.itsvg.in)
+Construo interfaces escaláveis, acessíveis e fáceis de manter, com atenção especial a **Design Systems (Storybook)** e **qualidade com testes automatizados (Playwright)**.
 
-- 🔭 I’m currently working on: [Baloon consultoria de marketing](<[https://www.linkedin.com/company/baloon-consultoria-de-marketing/posts/?feedView=all]>)
-- 🌱 I’m currently learning: JavaScript, ReactJS, and ReactTS
-- ❓ Ask me about: Anything related to hardware and games
-- ⚡ Fun fact: I initially learned about hardware and discovered the world of programming two years later.
-- 🌐 Portfólio: [https://pierresouza.dev.br/](https://pierresouza.dev.br/)
+<p align="left">
+  <a href="https://pierresouza.dev.br/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
+  </a>
+  <a href="https://linkedin.com/in/pierre-souza" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:herouserpierre@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-## My Skill Set
+---
 
-### Front-End
+### 🚀 Stack principal
 
-<div align="center" style="display:flex; justify-content:center; gap:24px;" >
- <a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>
-      <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>
-      <a href="https://www.tailwindcss.com/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/tailwindcss.svg" alt="Tailwind CSS" height="50" /></a>
-      <a href="https://sass-lang.com/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/sass-original.svg" alt="Sass" height="50" /></a>
-      <a href="https://styled-components.com/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/styled-components.png" alt="Styled Components" height="50" /></a>
-      <a href="https://www.javascript.com/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>
-      <a href="https://reactjs.org/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>
-      <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>
-      <a href="https://nextjs.org/" target="_blank"><img src="https://profilinator.rishav.dev/skills-assets/nextjs.png" alt="NextJS" height="50" /></a>  
-</div>
+| Área | Tecnologias |
+| :--- | :--- |
+| **Front-End** | React, TypeScript, Next.js, JavaScript (ES6+), HTML5, CSS3 |
+| **Estilização** | Tailwind CSS, Sass, Styled Components |
+| **Qualidade & UI** | Storybook, Playwright, Cypress |
 
-## Find Me on:
+---
 
-<div align="center" style="">
+### 📌 Projetos em destaque
 
-<a href="https://linkedin.com/in/pierre-souza" target="_blank">
-<img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"  />
-</a>
-<a href="mailto:herouserpierre@gmail.com" target="_blank" style="display:inline">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"  />
-</a>
+- **[Portfólio](https://github.com/pierresouza/Portifolio)** — Meu site pessoal em produção ([pierresouza.dev.br](https://pierresouza.dev.br/)).
+- **[PoC Storybook](https://github.com/pierresouza/Poc-storybook)** — Prova de conceito de documentação core para os projetos tech da Prefeitura de São Paulo.
+- **[PoC Playwright](https://github.com/pierresouza/poc-playwright)** — Automação de testes ponta a ponta (E2E) com TypeScript.
+- **[Ateliê Sueli Crochê](https://github.com/pierresouza/ateliesuelicroche)** — Projeto web desenvolvido em TypeScript.
 
-</div>
+---
 
-## GitHub Stats
+### 📊 Atividade no GitHub
 
-<div align="center">
-  <img width="50%" height="200em" src="https://github-readme-stats.vercel.app/api?username=pierresouza&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-</div>
-
-<br>
-
-<div align="center">
-  <img height="400em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pierresouza&langs_count=10&theme=radical&layout=compact"/>
-</div>
-
-## Week Stats
-
-<div align="center">
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=pierresouza&hide_border=true&date_format=j%20M%5B%20Y%5D&mode=weekly&card_width=460)
-
-</div>
-
-<br/>
-
-## GitHub Trophies
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=pierresouza&theme=dark&margin-w=15&margin-h=15&row=2&column=5" />
-</div>
-<br>
-
-## GitHub Profile Summary
-
-<div align="center">
- 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pierresouza&theme=github-dark"/>
-
-
-</div>
-
-<div align="center">
-
-![Contribution Grid Snake](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg)
- 
-</div>
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=FFF&height=150&section=footer"/>
+<p align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=pierresouza&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pierresouza&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
+</p>
