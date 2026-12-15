@@ -43,7 +43,7 @@ Construo interfaces escaláveis, acessíveis e fáceis de manter, com atenção 
 
 ### 📌 Projetos técnicos em destaque
 
-- **[SyncHR](https://github.com/pierresouza/SyncHR)** — Copiloto de IA para calibração de liderança e gestão de conflitos em conformidade com a LGPD ([synhc.tech](https://synhc.tech/)).
+- **[SyncHR](https://github.com/pierresouza/SyncHR)** — Copiloto de IA para calibração de liderança e gestão de conflitos em conformidade com a LGPD ([synhc.tech](https://synchr.tech/)).  
 - **[PoC Storybook](https://github.com/pierresouza/Poc-storybook)** — Prova de conceito de documentação core para os projetos tech da Prefeitura de São Paulo.
 - **[PoC Playwright](https://github.com/pierresouza/poc-playwright)** — Automação de testes ponta a ponta (E2E) com TypeScript.
 - **[Portfólio](https://github.com/pierresouza/Portifolio)** — Meu site pessoal em produção ([pierresouza.dev.br](https://pierresouza.dev.br/)).
