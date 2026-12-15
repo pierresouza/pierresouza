@@ -28,12 +28,25 @@ Construo interfaces escaláveis, acessíveis e fáceis de manter, com atenção 
 
 ---
 
-### 📌 Projetos em destaque
+### 💼 Projetos para clientes reais
 
-- **[Portfólio](https://github.com/pierresouza/Portifolio)** — Meu site pessoal em produção ([pierresouza.dev.br](https://pierresouza.dev.br/)).
+| Cliente | O que foi entregue | Stack |
+| :--- | :--- | :--- |
+| **[Ateliê Sueli Crochê](https://ateliesuelicroche.netlify.app/)** ([repo](https://github.com/pierresouza/ateliesuelicroche)) | Loja virtual completa com catálogo interativo, favoritos, sacola e atendimento via WhatsApp. | Next.js, TypeScript, Tailwind CSS |
+| **[Rocket Visuals](http://rocketvisuals.com.br/)** ([repo](https://github.com/pierresouza/RocketVisuals)) | Site institucional para produtora de vídeos focada em VFX e motion design. | Next.js, TypeScript, Tailwind CSS, Shadcn |
+| **[Cinese Filmes](https://www.cinesefilmes.com/)** | Site institucional para produtora audiovisual de campanhas e experiências visuais. | Next.js, TypeScript, Tailwind CSS |
+| **[Levita Care](https://levitacare.com.br/)** | Site institucional para empresa de serviços de saúde e bem-estar. | Next.js, TypeScript, Tailwind CSS, Shadcn |
+| **[Seiko Partners](https://seikopartners.com.br/)** | Site institucional para consultoria empresarial. | 11ty, Nunjucks, CSS, JavaScript |
+| **[Power Manutenção](https://powermanutencao.com.br/)** | Site institucional para empresa especializada em manutenção automotiva e agrícola. | HTML, CSS, JavaScript, WordPress |
+
+---
+
+### 📌 Projetos técnicos em destaque
+
+- **[SyncHR](https://github.com/pierresouza/SyncHR)** — Copiloto de IA para calibração de liderança e gestão de conflitos em conformidade com a LGPD ([synhc.tech](https://synhc.tech/)).
 - **[PoC Storybook](https://github.com/pierresouza/Poc-storybook)** — Prova de conceito de documentação core para os projetos tech da Prefeitura de São Paulo.
 - **[PoC Playwright](https://github.com/pierresouza/poc-playwright)** — Automação de testes ponta a ponta (E2E) com TypeScript.
-- **[Ateliê Sueli Crochê](https://github.com/pierresouza/ateliesuelicroche)** — Projeto web desenvolvido em TypeScript.
+- **[Portfólio](https://github.com/pierresouza/Portifolio)** — Meu site pessoal em produção ([pierresouza.dev.br](https://pierresouza.dev.br/)).
 
 ---
 
