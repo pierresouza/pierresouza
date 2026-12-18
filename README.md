@@ -53,6 +53,7 @@ Construo interfaces escaláveis, acessíveis e fáceis de manter, com atenção 
 ### 📊 Atividade no GitHub
 
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=pierresouza&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=pierresouza&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
+
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pierresouza&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
 </p>
